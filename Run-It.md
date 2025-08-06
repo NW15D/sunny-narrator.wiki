@@ -7,7 +7,7 @@ Run it , full mode :
 
 `pip install -r requirements_ner.txt`
 
-**MANUALLY EDIT AND COPY env_sample to .env**
+**MANUALLY EDIT (insert your params into source and target lang, file , country, api base and api key AND COPY env_sample to .env**
 
 #first run ,vocabulary created
 
