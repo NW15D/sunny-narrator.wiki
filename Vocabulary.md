@@ -1,4 +1,4 @@
-it makes automatically vocabulary for book.
+it makes automatically vocabulary for book. Editing the dictionary file is the most important part of the translation work.
  
 1. Make NER via spaCy lib and search for proper names in the text
 2. identifies the most used words in the text
