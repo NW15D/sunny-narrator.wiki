@@ -9,12 +9,12 @@ Run it , full mode :
 
 **MANUALLY EDIT AND COPY env_sample to .env**
 
-#first run for vocabulary create
+#first run ,vocabulary created
 
 `python app.py`
 
 **MANUALLY EDIT bookname.dic**
 
-#second run for translating
+#second run , translating
 
 `python app.py`
