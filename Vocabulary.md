@@ -5,5 +5,3 @@ it makes automatically vocabulary for book.
 3. Combines lists
 4. inserts words dynamically by complete match when translating a chunk
 4.1 can also use cosine search instead of word matching and substitute words for transmission more accurately, but this requires a GPU at the script execution site. it function in src/ner.py
-NER 
-+50 words
