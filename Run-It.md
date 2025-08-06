@@ -13,7 +13,7 @@ Run it , full mode :
 
 `python app.py`
 
-**MANUALLY EDIT bookname.dic**
+**MANUALLY EDIT /books/bookname.dic**
 
 #second run , translating
 
