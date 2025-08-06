@@ -10,7 +10,7 @@ Run it , full mode :
 
 **MANUALLY EDIT AND COPY env_sample to .env**
 1. insert your params into source and target lang, file , country, api base and api key
-2. If source_lang not english , change [NERMODEL](https://spacy.io/usage/models) to yours , or disable NER (NER=False)
+2. If source_lang not english , change [NERMODEL](https://spacy.io/usage/models) to yours and download it , or disable NER (NER=False)
 
 #first run ,vocabulary created
 
