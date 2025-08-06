@@ -6,7 +6,8 @@ Run it , full mode :
 `cd sunny_narrator`
 
 `pip install -r requirements_ner.txt`
-` pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_lg-3.8.0/en_core_web_lg-3.8.0-py3-none-any.whl`
+
+`pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_lg-3.8.0/en_core_web_lg-3.8.0-py3-none-any.whl`
 
 **MANUALLY EDIT AND COPY env_sample to .env**
 1. insert your params into source and target lang, file , country, api base and api key
