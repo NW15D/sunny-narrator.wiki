@@ -1,5 +1,5 @@
 
-Run it , full mode :
+Run it with CUDA, full mode :
 
 `git clone https://github.com/neowisard/sunny_narrator`
 
@@ -13,12 +13,12 @@ Run it , full mode :
 1. insert your params into source and target lang, file , country, api base and api key
 2. If source_lang not english , change [NERMODEL](https://spacy.io/usage/models) to yours and download it , or disable NER (NER=False)
 
-#first run ,vocabulary created
+#first run ,vocabulary created (dic file)
 
 `python app.py`
 
 **MANUALLY EDIT /books/bookname.dic**
 
-#second run , translating
+#second run , translating 
 
 `python app.py`
