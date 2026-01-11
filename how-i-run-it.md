@@ -1,11 +1,13 @@
+You will need 
+Nvidia GPU (up to 4Gb ), installed [CUDA](https://developer.nvidia.com/cuda-downloads), can check it "nvcc -V"
 
 Run it with CUDA, full mode :
 
-`git clone https://github.com/neowisard/sunny_narrator`
+`git clone https://github.com/NW15D/sunny-narrator`
 
-`cd sunny_narrator`
+`cd sunny-narrator`
 
-`pip install -r requirements_ner.txt`
+`pip install -r requirements.txt`
 
 `pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_lg-3.8.0/en_core_web_lg-3.8.0-py3-none-any.whl`
 
